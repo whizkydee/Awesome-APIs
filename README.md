@@ -303,6 +303,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 ### Face Recognition
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
+| [**FaceSwap Image & Video API**](https://api.market/store/magicapi/faceswap-capix) | Swap faces in images and videos, with docs and a playground on the API.market listing. 100-call free trial. | 💸 |
 | [**Kairos**](https://www.kairos.com/) | Face recognition, emotion analysis and measuring engagement of people in images or videos for any mobile or web application. 30 Day Trial | 💸 |
 | [**Skybiometry**](https://www.skybiometry.com) | Face detection, emotional analysis, face grouping, recognition service and tagging the photo. | **N/A** |
 
